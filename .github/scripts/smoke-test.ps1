@@ -41,6 +41,10 @@ function Get-InstalledLayout([string]$ExpectedVersion) {
 }
 
 function Test-BuiltPayload($App) {
+    if (!$App.DisplayIcon -or $App.DisplayIcon.Trim('"') -ne $App.UninstallString.Trim('"')) {
+        throw 'Installed apps did not register the custom uninstall icon'
+    }
+
     foreach ($architecture in $installedDlls.Keys) {
         $built = Get-FileHash -LiteralPath (Join-Path $repo "build\$architecture\ualtgr.dll")
         $installed = Get-FileHash -LiteralPath $installedDlls[$architecture]

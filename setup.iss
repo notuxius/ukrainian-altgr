@@ -1,4 +1,4 @@
-#define Version "1.0.3"
+#define Version "1.0.4"
 #define LayoutKey "SYSTEM\CurrentControlSet\Control\Keyboard Layouts"
 #define LayoutID "a7720422"
 #define LayoutFile "ualtgr.dll"
@@ -17,8 +17,10 @@ ArchitecturesInstallIn64BitMode=x64os
 PrivilegesRequired=admin
 OutputDir=dist
 OutputBaseFilename=Ukrainian-AltGr-x64
+SetupIconFile=ukrainian-altgr.ico
 WizardStyle=modern
 UninstallDisplayName=Ukrainian AltGr keyboard layout
+UninstallDisplayIcon={uninstallexe}
 
 [Files]
 Source: "build\amd64\ualtgr.dll"; DestDir: "{sys}"; Flags: replacesameversion restartreplace uninsrestartdelete
