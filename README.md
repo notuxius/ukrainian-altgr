@@ -1,5 +1,7 @@
 # Ukrainian AltGr
 
+<img src="ukrainian-altgr.png" alt="Ukrainian AltGr icon" width="128" height="128">
+
 A native Ukrainian keyboard layout for x64 Windows 10 and 11, with the key positions and modifier behavior of the Ukrainian SVK layout by svk.pp.ua (2010). Right Alt is AltGr. The ordinary Ukrainian letters stay in their familiar positions.
 
 ## Install

@@ -26,6 +26,7 @@ UninstallDisplayIcon={uninstallexe}
 Source: "build\amd64\ualtgr.dll"; DestDir: "{sys}"; Flags: replacesameversion restartreplace uninsrestartdelete
 Source: "build\wow64\ualtgr.dll"; DestDir: "{syswow64}"; Flags: replacesameversion restartreplace uninsrestartdelete
 Source: "README.md"; DestDir: "{app}"; Flags: ignoreversion
+Source: "ukrainian-altgr.png"; DestDir: "{app}"; Flags: ignoreversion
 
 [Registry]
 Root: HKLM64; Subkey: "{#LayoutKey}\{#LayoutID}"; ValueType: string; ValueName: "Layout File"; ValueData: "{#LayoutFile}"; Flags: uninsdeletekey
