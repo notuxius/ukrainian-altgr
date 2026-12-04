@@ -1,4 +1,4 @@
-#define Version "1.0.5"
+#define Version "1.0.6"
 #define LayoutKey "SYSTEM\CurrentControlSet\Control\Keyboard Layouts"
 #define LayoutID "a7720422"
 #define LayoutFile "ualtgr.dll"
@@ -26,6 +26,7 @@ UninstallDisplayIcon={uninstallexe}
 Source: "build\amd64\ualtgr.dll"; DestDir: "{sys}"; Flags: replacesameversion restartreplace uninsrestartdelete
 Source: "build\wow64\ualtgr.dll"; DestDir: "{syswow64}"; Flags: replacesameversion restartreplace uninsrestartdelete
 Source: "README.md"; DestDir: "{app}"; Flags: ignoreversion
+Source: "LICENSE"; DestDir: "{app}"; Flags: ignoreversion
 Source: "ukrainian-altgr.png"; DestDir: "{app}"; Flags: ignoreversion
 
 [Registry]
