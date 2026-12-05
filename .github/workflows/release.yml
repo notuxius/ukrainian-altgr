@@ -13,7 +13,7 @@ jobs:
     runs-on: windows-2022
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
       - name: Check release version
         if: github.ref_type == 'tag'
         shell: pwsh
@@ -37,7 +37,7 @@ jobs:
           if ($process.ExitCode -ne 0) { throw "MSI extraction failed ($($process.ExitCode))" }
           $inno = Join-Path ${env:ProgramFiles(x86)} 'Inno Setup 6\ISCC.exe'
           .\build.ps1 -Toolkit $toolkit -InnoCompiler $inno
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.13'
           architecture: x64
@@ -46,13 +46,13 @@ jobs:
       - name: Smoke test installer lifecycle
         shell: pwsh
         run: .\.github\scripts\smoke-test.ps1 -BuildCommit $env:GITHUB_SHA
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.13'
           architecture: x86
       - name: Verify WOW64 layout
         run: python -B -O verify.py --layout build/wow64/ualtgr.dll
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: github.ref_type == 'tag'
         with:
           name: Ukrainian-AltGr-x64
@@ -67,7 +67,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7
         with:
           name: Ukrainian-AltGr-x64
       - name: Publish
